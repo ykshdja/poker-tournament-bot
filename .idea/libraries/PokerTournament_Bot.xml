@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="PokerTournament Bot">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/StarterCode-poker.zip!/" />
+      <root url="jar://$PROJECT_DIR$/poker2022_v1.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
